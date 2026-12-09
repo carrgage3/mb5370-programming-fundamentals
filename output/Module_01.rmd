@@ -1,0 +1,18 @@
+---
+title: "Module_01.rmd"
+author: "Gage Carr"
+date: "2026-12-06"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+#| message: false
+#| warning: false
+
+# Execute Workshop 1 R script
+source("../code/Module_01.R") # change the filepath/name if required 
+```
